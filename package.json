@@ -1,0 +1,23 @@
+{
+  "name": "al-comal-site",
+  "version": "1.0.0",
+  "description": "Al Comal - Pupusa Heating Guide",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AEVALLE1/al-comal-site.git"
+  },
+  "keywords": ["pupusas", "al-comal", "heating-guide"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AEVALLE1/al-comal-site/issues"
+  },
+  "homepage": "https://github.com/AEVALLE1/al-comal-site#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
